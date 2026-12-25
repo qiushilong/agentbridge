@@ -3,6 +3,7 @@
 ![AgentBridge Pro](./assets/cover.png)
 
 > 🌐 **在线交互演示官网**：[https://qiushilong.github.io/agentbridge/](https://qiushilong.github.io/agentbridge/)
+> ⚡ **爱发电官方创作者主页与商业版获取**：[https://ifdian.net/a/agentbridge](https://ifdian.net/a/agentbridge)
 
 **0 公网 IP · 0 云服务器 · 0 域名备案 · 0 内网穿透！**
 基于飞书官方 `lark-oapi` WebSocket 长连接与钉钉官方 `dingtalk-stream` 流式协议 + 标准 **MCP (Model Context Protocol)**，3 分钟让你的 **Cursor / Claude Code / Windsurf / Antigravity** 连上手机飞书与钉钉：
@@ -12,4 +13,6 @@
 - **`check_phone_inbox`**：出门在外随时往飞书发灵感留言，AI 自动读取执行。
 - **`agentbridge-watch`**：包装任意深度学习训练或长构建命令，跑完或半夜崩溃立刻推送耗时、退出码与末尾 20 行日志。
 
-👉 访问官网查看交互式演示与一键获取旗舰完整包：[https://qiushilong.github.io/agentbridge/](https://qiushilong.github.io/agentbridge/)
+👉 **官方支持与获取地址**：
+- 产品交互演示站：[https://qiushilong.github.io/agentbridge/](https://qiushilong.github.io/agentbridge/)
+- 爱发电创作者主页：[https://ifdian.net/a/agentbridge](https://ifdian.net/a/agentbridge)

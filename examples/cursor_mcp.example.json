@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "agentbridge-pro": {
+      "command": "D:\\Tools\\AgentBridge-Pro-v1.0\\.venv\\Scripts\\python.exe",
+      "args": [
+        "D:\\Tools\\AgentBridge-Pro-v1.0\\src\\mcp_server.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
